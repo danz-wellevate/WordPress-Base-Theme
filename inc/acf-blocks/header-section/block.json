@@ -1,0 +1,26 @@
+{
+  "name": "acf/header-section",
+  "title": "Header Section",
+  "description": "Header Section block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "header-section"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/header-section/header-section.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/header-section/preview.jpg"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "acf/inquiry-outcome",
+  "title": "Inquiry Outcome",
+  "description": "Inquiry Outcome block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "inquiry-outcome"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/inquiry-outcome/inquiry-outcome.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/inquiry-outcome/preview.jpg"
+      }
+    }
+  }
+}

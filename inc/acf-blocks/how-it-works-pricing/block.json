@@ -1,0 +1,26 @@
+{
+  "name": "acf/how-it-works-pricing",
+  "title": "How It Works Pricing",
+  "description": "How It Works Pricing block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "how-it-works-pricing"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/how-it-works-pricing/how-it-works-pricing.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/how-it-works-pricing/preview.jpg"
+      }
+    }
+  }
+}

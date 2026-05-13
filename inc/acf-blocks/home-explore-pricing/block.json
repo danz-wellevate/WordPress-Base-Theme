@@ -1,0 +1,26 @@
+{
+  "name": "acf/home-explore-pricing",
+  "title": "Home Explore Pricing",
+  "description": "Home Explore Pricing block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "home-explore-pricing"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/home-explore-pricing/home-explore-pricing.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/home-explore-pricing/preview.jpg"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "acf/home-lets-talk",
+  "title": "Home Lets Talk",
+  "description": "Home Lets Talk block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "home-lets-talk"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/home-lets-talk/home-lets-talk.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/home-lets-talk/preview.jpg"
+      }
+    }
+  }
+}

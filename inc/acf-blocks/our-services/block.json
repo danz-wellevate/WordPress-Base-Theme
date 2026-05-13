@@ -1,0 +1,26 @@
+{
+  "name": "acf/our-services",
+  "title": "Our Services",
+  "description": "Our Services block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "our-services"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/our-services/our-services.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/our-services/preview.jpg"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+    "name": "acf/collaboration-logos",
+    "title": "Collaboration Logo",
+    "description": "Theme styled Collaboration Logo block.",
+    "category": "custom-layout",
+    "icon": "text",
+    "keywords": ["collaboration-logos", "logo", "slider", "partners", "image"],
+    "acf": {
+        "mode": "auto",
+        "renderTemplate": "collaboration-logos.php"
+    },
+    "align": "full",
+    "supports" : {
+        "anchor" : true
+    },
+    "example": {
+        "attributes": {
+            "mode" : "preview",
+            "data" : {
+                "preview_image" : "collaboration-logos/preview.jpg"
+            }
+        }
+    }
+}

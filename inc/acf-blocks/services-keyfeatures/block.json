@@ -1,0 +1,24 @@
+{
+    "name": "acf/services-keyfeatures",
+    "title": "Service key Features",
+    "description": "Theme styled Key Features block.",
+    "category": "custom-layout",
+    "icon": "text",
+    "keywords": ["services-keyfeatures", "text", "rich text"],
+    "acf": {
+        "mode": "auto",
+        "renderTemplate": "services-keyfeatures.php"
+    },
+    "align": "full",
+    "supports" : {
+        "anchor" : true
+    },
+    "example": {
+        "attributes": {
+            "mode" : "preview",
+            "data" : {
+                "preview_image" : "services-keyfeatures/preview.jpg"
+            }
+        }
+    }
+}

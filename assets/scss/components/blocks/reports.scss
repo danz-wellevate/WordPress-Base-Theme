@@ -1,0 +1,51 @@
+/* Reports Block Styles */
+.block--custom-layout__reports {
+  @include section-padding($gp_vertical_desktop, $gp_vertical_mobile, $gp_vertical_tablet);
+  .reports-container {
+    margin-top: 50px;
+    display: flex;
+    @include article-card;
+    @media (max-width: $vp_tabletLandscape) {
+      margin-top: 40px;
+    }
+    @media (max-width: $vp_mobileLandscape) {
+      margin-top: 30px;
+    }
+  }
+
+  .article-item {
+    flex: 0 0 auto; 
+    width: 25%; 
+    box-sizing: border-box;
+  }  
+
+  .swiper-button-next, .swiper-button-prev {
+    background-color: white;
+    width: 63px;
+    height: 63px;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    z-index: 99;
+    filter: drop-shadow(0 0 9.1px rgba(0, 0, 0, 0.25));
+
+    svg {
+      width: 18.9px;
+      height: 31.587px;
+      flex-shrink: 0;
+    }
+
+    &::after {
+      display: none !important;
+      content: none !important;
+    }
+
+    @media (max-width: $vp_tabletLandscape) {
+      width: 40px;
+      height: 40px;
+      svg {
+        width: 12px;
+        height: 20.055px;
+      }
+    }
+  }
+}

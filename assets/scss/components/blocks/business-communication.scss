@@ -1,0 +1,191 @@
+.block--custom-layout__business-communication{
+    @include section-padding($gp_vertical_desktop, $gp_vertical_mobile);
+
+    .container {
+        height: 100%;
+
+        .inner-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: 1fr;
+            grid-column-gap: 75px;
+            grid-row-gap: 0px;
+
+            @media (max-width: $vp_mobileLandscape) {
+                grid-template-columns: repeat(1, 1fr);
+                grid-row-gap: 40px;
+            }
+
+            .col {
+                padding-right: 0px; 
+                padding-left: 0px;
+            }
+
+            .col:first-child {
+                position: relative; // Ensure the sticky element references a scrollable ancestor
+            }
+    
+            .headlines.sticky-headlines {
+                position: sticky;
+                top: 100px; // Adjust this depending on your desired offset
+                align-self: start; // Prevent stretching
+                @media (max-width: $vp_mobileLandscape) {
+                    position: inherit;
+                    top: 100px;
+                }
+            }
+    
+
+            .headlines {
+                .heading {
+                    @include heading-style;
+                    margin-bottom: 0;
+                    @media (max-width: $vp_mobileLandscape) {
+                        br {
+                            display: contents;
+                        }
+                    }
+                }
+        
+                .subheading {
+                    font-size: 50px;
+                    font-weight: 700;
+                    line-height: 70px;
+                    color: #868686;
+                    margin-bottom: 70px;
+                    @media (max-width: $vp_tabletLandscape) {
+                        font-size: 26px;
+                        line-height: 36px;
+                        margin-bottom: 20px;
+                    }
+                }
+        
+                .text-highlight {
+                    font-size: 400px;
+                    font-weight: 700;
+                    line-height: 50px;
+                }
+
+                p {
+                    @include descriptor-style ;
+                }
+
+                @media (max-width: $vp_mobileLandscape) {
+                    display: none;    
+                }
+
+                
+            }
+
+
+              .headlines-mobile {
+                display: none;
+                .heading {
+                    @include heading-style;
+                    margin-bottom: 0;
+                    @media (max-width: $vp_mobileLandscape) {
+                        br {
+                            display: contents;
+                        }
+                    }
+                }
+        
+                .subheading {
+                    font-size: 50px;
+                    font-weight: 700;
+                    line-height: 70px;
+                    color: #868686;
+                    margin-bottom: 70px;
+                    @media (max-width: $vp_tabletLandscape) {
+                        font-size: 26px;
+                        line-height: 36px;
+                        margin-bottom: 30px;
+                    }
+                }
+        
+                .text-highlight {
+                    font-size: 400px;
+                    font-weight: 700;
+                    line-height: 50px;
+                }
+
+                p {
+                    @include descriptor-style ;
+                    margin-bottom: 10px;
+                }
+                @media (max-width: $vp_mobileLandscape) {
+                    display: block;
+                }
+            }
+    
+            .content-repeater {
+                @media (max-width: $vp_mobileLandscape) {
+                    margin-top: 0px;
+                }
+
+                .content-repeater__item {
+                    border-radius: 5px;
+                    padding: 50px 25px;
+                    margin-bottom: 25px;
+
+                    @media (max-width: $vp_mobileLandscape) {
+                        padding: 30px 15px;
+                    }
+            
+                    .header {
+                        font-weight: 600;
+                        margin-bottom: 10px;
+                        @media (max-width: $vp_mobileLandscape) {
+                            font-size: 16px;
+                        }
+                    }
+            
+                    .separator {
+                        height: 1px;
+                        width: 100%;
+                        background-color: #9C9C9C;
+                        margin-bottom: 25px;
+                        @media (max-width: $vp_mobileLandscape) {
+                            margin-bottom: 15px;
+                        }
+                    }
+            
+                    .descriptor {
+                        font-size: 20px;
+                        font-weight: 500;
+                        line-height: 30px;
+                        margin-bottom: 70px;
+                        
+                        @media (max-width: $vp_mobileLandscape) {
+                            font-size: 12px;
+                            line-height: 19px;
+                            margin-bottom: 30px;
+                        }
+                    }
+            
+               .cta-link-content {
+                    background-color: $white;
+                    color: $black;
+                    font-weight: 400;
+                }
+        }
+            
+                /* Apply styles from the 3rd item onward */
+                .content-repeater__item:nth-child(n+4) {
+                    .header, .separator, .descriptor {
+                        color: $white !important;
+                    }
+            
+                    // .cta-link {
+                    //     color: $white !important;
+            
+                    //     /* Ensure the SVG path fills with white */
+                    //     svg path {
+                    //         fill: $white !important;
+                    //     }
+                    // }
+                }
+            }
+        }
+    }
+}

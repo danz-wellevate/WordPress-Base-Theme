@@ -1,0 +1,26 @@
+{
+  "name": "acf/our-services-engage",
+  "title": "Our Services Engage",
+  "description": "Our Services Engage block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "our-services-engage"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/our-services-engage/our-services-engage.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/our-services-engage/preview.jpg"
+      }
+    }
+  }
+}

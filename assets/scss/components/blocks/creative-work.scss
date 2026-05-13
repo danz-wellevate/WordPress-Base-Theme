@@ -1,0 +1,50 @@
+/* Creative Work Block Styles */
+.block--custom-layout__creative-work {
+  @include section-padding($gp_vertical_desktop, $gp_vertical_mobile, $gp_vertical_tablet);
+
+   .cw_content_repeater {
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+      .item {
+        display: flex;
+        gap: 30px;
+        padding: 30px;
+        border-bottom: 1px solid $gray-2;
+        align-items: center;
+        .body_text {
+          font-weight: 700;
+        }
+        svg {
+          height: 40px;
+          width: auto;
+          flex-shrink: 0;
+        }
+        &:last-child {
+          border: none;
+        }
+      }
+
+      @media (max-width: $vp_tabletLandscape) {
+        margin-top: 40px;
+        .item {
+          padding: 20px;
+          gap: 20px;
+          svg {
+            height: 30px;
+          }
+        }
+      }
+
+      @media (max-width: $vp_mobileLandscape) {
+        margin-top: 30px;
+        .item {
+          gap: 15px;
+          padding: 15px;
+          svg {
+            height: 25px;
+          }
+        }
+      }
+   }
+}

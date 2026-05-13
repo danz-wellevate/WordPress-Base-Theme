@@ -1,0 +1,26 @@
+{
+  "name": "acf/reports",
+  "title": "Reports",
+  "description": "Reports block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "reports"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/reports/reports.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/reports/preview.jpg"
+      }
+    }
+  }
+}

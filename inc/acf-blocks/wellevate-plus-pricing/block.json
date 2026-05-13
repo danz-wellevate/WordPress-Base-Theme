@@ -1,0 +1,26 @@
+{
+  "name": "acf/wellevate-plus-pricing",
+  "title": "Wellevate Plus Pricing",
+  "description": "Wellevate Plus Pricing block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "wellevate-plus-pricing"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/wellevate-plus-pricing/wellevate-plus-pricing.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/wellevate-plus-pricing/preview.jpg"
+      }
+    }
+  }
+}

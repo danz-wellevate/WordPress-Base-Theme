@@ -1,0 +1,176 @@
+/* What Does Wellevate Do Block Styles */
+.block--custom-layout__what-does-wellevate-do {
+  padding: 0 0 $gp_vertical_desktop 0;
+
+  @media (max-width: $vp_tabletLandscape) {
+    padding: 0 0 $gp_vertical_tablet 0;
+  }
+
+  @media (max-width: $vp_mobileLandscape) {
+    padding: 0 0 $gp_vertical_mobile 0;
+  }
+
+  .section-header {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    h2.heading {
+      @include typography(30px, normal, 700, $black);
+      margin-bottom: 0;
+
+      @media (max-width: $vp_tabletLandscape) and (min-width: ($vp_mobileLandscape + 1)) {
+        @include typography(24px, normal, 700, $black);
+      }
+
+      @media (max-width: $vp_mobileLandscape) {
+        @include typography(16px, 26px, 700, $black);
+      }
+    }
+
+    .descriptor {
+      @include typography(30px, normal, 700, #B6B6B6);
+      margin-top: 0;
+
+      @media (max-width: $vp_tabletLandscape) and (min-width: ($vp_mobileLandscape + 1)) {
+        @include typography(24px, 24px, 700, #B6B6B6);
+      }
+
+      @media (max-width: $vp_mobileLandscape) {
+        @include typography(16px, 26px, 700, #B6B6B6);
+      }
+    }
+
+    
+    p {
+      font-family: 'Aptos', sans-serif; 
+      @include typography(18px, 28px, 400, #434343);
+
+      @media (max-width: $vp_tabletLandscape) and (min-width: ($vp_mobileLandscape + 1)) {
+        @include typography(14px, 24px, 400, #434343);
+      }
+
+      @media (max-width: $vp_mobileLandscape) {
+        @include typography(12px, 22px, 400, #434343);
+      }
+    }
+  }
+
+  .content-repeater {
+    margin-top: 60px;
+
+    &.grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      align-items: start;
+
+      @media (max-width: $vp_tabletLandscape) and (min-width: ($vp_mobileLandscape + 1)) {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+      }
+
+      @media (max-width: $vp_mobileLandscape) {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      .icon-svg {
+        height: 40px;
+        width: 40px;
+        margin-bottom: 30px;
+        flex-shrink: 0;
+
+        @media (max-width: $vp_tabletLandscape) and (min-width: ($vp_mobileLandscape + 1)) {
+          height: 30px;
+          width: 30px;
+          margin-bottom: 20px;
+        }
+
+        @media (max-width: $vp_mobileLandscape) {
+          height: 25px;
+          width: 25px;
+          margin-bottom: 15px;
+        }
+
+        svg {
+          @media (max-width: $vp_tabletLandscape) and (min-width: ($vp_mobileLandscape + 1)) {
+            height: 30px;
+            width: 30px;
+          }
+
+          @media (max-width: $vp_mobileLandscape) {
+            height: 25px;
+            width: 25px;
+          }
+        }
+      }
+
+      .content {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+
+        .header {
+          @include typography(24px, 34px, 700, $black);
+          margin-bottom: 25px;
+          min-height: 68px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+
+          @media (max-width: $vp_tabletLandscape) and (min-width: ($vp_mobileLandscape + 1)) {
+            @include typography(16px, 26px, 700, $black);
+            margin-bottom: 15px;
+            min-height: 52px;
+          }
+
+          @media (max-width: $vp_mobileLandscape) {
+            @include typography(14px, 24px, 700, $black);
+            margin-bottom: 15px;
+            min-height: 48px;
+          }
+        }
+
+        p {
+          @include typography(18px, 28px, 400, #434343);
+          font-family: 'Aptos', sans-serif;
+
+          br {
+            display: contents;
+          }
+
+          @media (max-width: $vp_tabletLandscape) and (min-width: ($vp_mobileLandscape + 1)) {
+            @include typography(12px, 24px, 400, #434343);
+          }
+
+          @media (max-width: $vp_mobileLandscape) {
+            @include typography(12px, 22px, 400, #434343);
+          }
+        }
+      }
+    }
+
+    .content-item {
+      background: #E6E6E6;
+      padding: 60px 30px;
+      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      height: 100%;
+      text-align: center;
+
+      @media (max-width: $vp_tabletLandscape) and (min-width: ($vp_mobileLandscape + 1)) {
+        padding: 30px 15px;
+      }
+
+      @media (max-width: $vp_mobileLandscape) {
+        padding: 40px 20px;
+      }
+
+    }
+  }
+}

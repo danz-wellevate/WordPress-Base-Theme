@@ -1,0 +1,24 @@
+{
+    "name": "acf/business-communication",
+    "title": "Business Communication",
+    "description": "Theme styled Business Communication block.",
+    "category": "custom-layout",
+    "icon": "text",
+    "keywords": ["business-communication", "scroll", "services"],
+    "acf": {
+        "mode": "auto",
+        "renderTemplate": "business-communication.php"
+    },
+    "align": "full",
+    "supports" : {
+        "anchor" : true
+    },
+    "example": {
+        "attributes": {
+            "mode" : "preview",
+            "data" : {
+                "preview_image" : "business-communication/preview.jpg"
+            }
+        }
+    }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "acf/talk-to-markus",
+  "title": "Talk To Markus",
+  "description": "Talk To Markus block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "talk-to-markus"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/talk-to-markus/talk-to-markus.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/talk-to-markus/preview.jpg"
+      }
+    }
+  }
+}

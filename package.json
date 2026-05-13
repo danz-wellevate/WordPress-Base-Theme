@@ -1,0 +1,27 @@
+{
+  "name": "wellevate-theme",
+  "version": "1.0.0",
+  "description": "WordPress theme with SCSS + Vite build pipeline",
+  "private": true,
+  "scripts": {
+    "dev": "npm-run-all --parallel sass:watch vite:watch watch:blocks",
+    "watch:blocks": "node dev/watch-blocks.js",
+    "sass:watch": "sass assets/scss/style.scss assets/css/style.css --watch",
+    "sass:build": "sass assets/scss/style.scss assets/css/style.css --style=compressed",
+    "vite:watch": "vite build --watch --mode development",
+    "vite:build": "vite build",
+    "clean": "rimraf dist assets/css",
+    "build": "npm run clean && npm run sass:build && npm run vite:build"
+  },
+  "devDependencies": {
+    "npm-run-all": "^4.1.5",
+    "rimraf": "^6.1.2",
+    "sass": "^1.93.2",
+    "vite": "^6.3.5"
+  },
+  "dependencies": {
+    "chokidar": "^4.0.3",
+    "gsap": "^3.14.2",
+    "tippy.js": "^6.3.7"
+  }
+}

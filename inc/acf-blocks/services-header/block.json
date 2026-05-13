@@ -1,0 +1,24 @@
+{
+    "name": "acf/services-header",
+    "title": "Services Header",
+    "description": "Theme styled Servics Header block.",
+    "category": "custom-layout",
+    "icon": "text",
+    "keywords": ["services-header", "banner", "hero"],
+    "acf": {
+        "mode": "auto",
+        "renderTemplate": "services-header.php"
+    },
+    "align": "full",
+    "supports" : {
+        "anchor" : true
+    },
+    "example": {
+        "attributes": {
+            "mode" : "preview",
+            "data" : {
+                "preview_image" : "wysiwyg/preview.jpg"
+            }
+        }
+    }
+}

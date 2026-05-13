@@ -1,0 +1,209 @@
+.block--custom-layout__services_keyfeatures {
+      
+    padding: $gp_vertical_desktop 0;
+    @media (max-width: $vp_mobileLandscape) {
+        padding: $gp_vertical_mobile 0;
+    }
+
+    .inner-container {
+   
+        .headlines {
+            .heading {
+                @include heading-style;
+            }
+            
+            .descriptor {
+                @include descriptor-style;
+                padding-bottom: 50px !important;
+                @media (max-width: $vp_mobileLandscape) {
+                    margin-bottom: 0px !important;
+                    padding-bottom: 30px !important;
+                }
+            }
+        }
+
+
+        .content-repeater {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+
+            .content-item {
+                @include transition;
+                padding: 0;
+                .accordion-header {
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    padding: 25px 25px 15px 25px;
+                    cursor: pointer;
+                    user-select: none;
+                    @media (max-width: $vp_mobileLandscape) {
+                        padding: 15px 10px 10px 10px;
+                    }
+                    svg {
+                        @media (max-width: $vp_mobileLandscape) {
+                            width: 11px;
+                            height: 11px;
+                        }
+                    }
+                }
+                .accordion-content {
+                    // display: none;
+                    height: 0;
+                    padding: 0 25px 0 25px;
+                    @media (max-width: $vp_mobileLandscape) {
+                        padding: 0 10px 0 10px;
+                    }
+                }
+                h3 {
+                    font-size: 26px;
+                    font-style: normal;
+                    line-height: 36px;     
+                    @media (max-width: $vp_mobileLandscape) {
+                        font-size: 12px;
+                        line-height: 19px; 
+                        margin-bottom: 0;
+                    }
+                }
+                p {
+                    font-size: 20px;
+                    font-style: normal;
+                    line-height: 30px;
+                    @media (max-width: $vp_mobileLandscape) {
+                        font-size: 12px;
+                        line-height: 19px; 
+                    }
+                }
+            }
+        }
+
+        .icon {
+            display: none;
+            transition: opacity 0.3s ease;
+            &.icon-minus {
+                display: inline;
+            }
+        }
+
+        .content-item.active .accordion-content {
+            display: block;
+        }
+
+        .content-item.active {
+            .icon-plus {
+                display: inline;
+            }
+            .icon-minus {
+                display: none;
+            }
+        }
+
+        .content-item:nth-child(n+4) {
+            h3, p {
+                color: $white;
+            }
+            svg path {
+                fill: $white;
+            }
+        }
+
+
+        .cta-wrapper {
+            text-align: right;
+            margin-top: 50px;
+        
+            .cta-link-content {
+                background-color: $white;
+                color: $black;
+            }
+        }
+
+
+        .col-content {
+            display: flex;
+            padding-top: 50px;
+            gap: 25px;
+
+            @media (max-width: $vp_mobileLandscape) {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .col-content-item {
+                display: flex;
+                flex-direction: column;
+                flex: 1;
+                border-radius: 5px;
+                padding: 50px 25px;
+                background-color: #F2F2F2;
+                justify-content: space-between;
+
+                @media (max-width: $vp_mobileLandscape) {
+                    padding: 30px 15px;
+                    h3 {
+                        font-size: 16px;
+                        font-style: normal;
+                        font-weight: 700;
+                        line-height: 26px;
+                    }
+                }
+
+                .list {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 30px;
+                    list-style: none; 
+                    padding: 0;
+                    margin: 0;
+                    padding-top: 30px ;
+
+                    @media (max-width: $vp_mobileLandscape) {
+                        gap: 10px;
+                        padding-top: 10px ;
+                    }
+                    .list-item {
+                        display: flex;
+                        align-items: flex-start; 
+                        gap: 20px;
+                        font-size: 20px;
+                        font-style: normal;
+                        font-weight: 400;
+                        line-height: 30px;
+                        max-width: 100%; 
+                        word-break: break-word;
+
+                        svg {
+                            flex-shrink: 0;      
+                            width: 20px !important;
+                            height: 20px;
+                            min-width: 20px;      
+                            min-height: 20px;
+                            margin-top: 4px;     
+                        }
+                        @media (max-width: $vp_mobileLandscape) {
+                            font-size: 12px;
+                            font-weight: 400;
+                            line-height: 19px;
+                            gap: 15px;
+                        }
+                    }
+
+                }
+            }
+
+            .col-content-item:nth-child(2) {
+                background-color: #262626;
+                color: $white !important;
+                
+                .list .list-item svg path {
+                    fill: $white;
+                }
+            }
+
+            .col-content-item:nth-child(3) {
+                background-color: #D9D9D9;
+            }
+        }
+    }
+}

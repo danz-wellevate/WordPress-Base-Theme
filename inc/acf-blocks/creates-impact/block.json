@@ -1,0 +1,26 @@
+{
+  "name": "acf/creates-impact",
+  "title": "Creates Impact",
+  "description": "Creates Impact block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "creates-impact"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/creates-impact/creates-impact.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/creates-impact/preview.jpg"
+      }
+    }
+  }
+}

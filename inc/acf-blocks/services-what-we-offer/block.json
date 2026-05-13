@@ -1,0 +1,24 @@
+{
+    "name": "acf/services-what-we-offer",
+    "title": "Services What We Offer",
+    "description": "Theme styled Services What We Offer block.",
+    "category": "custom-layout",
+    "icon": "text",
+    "keywords": ["services-what-we-offer", "text", "rich text"],
+    "acf": {
+        "mode": "auto",
+        "renderTemplate": "services-what-we-offer.php"
+    },
+    "align": "full",
+    "supports" : {
+        "anchor" : true
+    },
+    "example": {
+        "attributes": {
+            "mode" : "preview",
+            "data" : {
+                "preview_image" : "services-what-we-offer/preview.jpg"
+            }
+        }
+    }
+}

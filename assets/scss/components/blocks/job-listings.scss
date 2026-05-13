@@ -1,0 +1,186 @@
+/* Job Listings Block Styles */
+.block--custom-layout__job-listings {
+  background-color: #E6E6E6;
+  padding: 100px 0;
+
+    .main-header {
+      margin-bottom: 60px;
+
+      h2 {
+        margin-bottom: 60px;
+      }
+    }
+
+    .job-listings-wrapper {
+
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: 1fr;
+      grid-column-gap: 15px;
+      grid-row-gap: 0px;
+
+      @media (max-width: $vp_tabletLandscape) {
+        grid-template-columns: repeat(2, 1fr);
+        grid-row-gap: 15px;
+      }
+
+      @media (max-width: $vp_mobileLandscape) {
+        grid-template-columns: 1fr;
+        grid-row-gap: 15px;
+      }
+
+      .article-item {
+        background-color: #FFF;
+        border: 1px solid #C7C7C7;
+        border-radius: 5px;
+
+        .featured-image {
+          img {
+            width: 100%;
+            height: 290px;
+            object-fit: cover;
+          }
+        }
+
+        .details {
+          padding: 30px 20px;
+
+          .post-item-details {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+
+            @media (max-width: $vp_mobileLandscape) {
+              display: flex;
+              margin-bottom: 30px;
+            }
+            
+            .category {
+              background-color: #F2F2F2;
+              border-radius: 5px;
+              padding: 8px 12px;
+              font-family: 'Aptos', sans-serif;
+              @include typography(16px, normal, 400, #000);
+
+              @media (max-width: $vp_tabletLandscape) {
+                @include typography(14px, normal, 400, #000);
+              }
+              @media (max-width: $vp_mobileLandscape) {
+                @include typography(12px, normal, 400, #000);
+              }
+            }
+
+            .date {
+              font-family: 'Aptos', sans-serif;
+              @include typography(12px, normal, 400, #000);
+
+              @media (max-width: $vp_tabletLandscape) {
+                @include typography(10px, normal, 400, #000);
+              }
+            }
+          }
+
+          .job-details {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+            .work-setup {
+              display: flex;
+              gap: 10px;
+              .work-setting-tag {
+                background-color: #E6E6E6;
+                color: #454545;
+                padding: 8px 8px;
+                border-radius: 5px;
+              }
+            }
+
+            .articles-excerpt {
+              margin-bottom: 32px;
+            }
+
+            svg {
+              width: 100%;
+            }
+
+            .btn-apply {
+              font-family: 'Aptos', sans-serif;
+              background-color: #000;
+              padding: 10px 10px;
+              border-radius: 10px;
+
+              @include transition;
+              @include typography(18px, normal, 700, #FFF);
+
+              @media (max-width: $vp_mobileLandscape) {
+                @include typography(16px, normal, 700, #FFF);
+              }
+
+              &:hover {
+                background-color: #0037FF;
+                text-decoration: none;
+              }
+
+            }
+
+
+          }
+
+        }
+
+      }
+    }
+
+    .no-listings-wrapper {
+      background-color: #FFF;
+      padding: 40px 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 100px;
+      border-radius: 10px;
+
+      .col {
+
+        h3 {
+          font-weight: 700;
+          margin-bottom: 20px;
+        }
+        flex: 1;
+      }
+    }
+
+    .cta-btn-desktop {
+      background-color: #FFF;
+      margin-top: 60px;
+    }
+
+    // Button styling
+    .button-wrapper {
+      margin-top: 60px;
+
+      @media (max-width: $vp_mobileLandscape) {
+        margin-top: 20px;
+      }
+
+      .articles-cta {
+        background-color: #E6E6E6 !important;
+        display: inline-flex;
+        padding: 15px 20px;
+        font-size: $cta_fontsize_desktop;
+        
+        svg path {
+          fill: $black;
+          stroke: $black;
+        }
+        
+        span {
+          color: $black;
+        }
+      }
+    }
+
+}

@@ -1,0 +1,94 @@
+.block--custom-layout__wellevate-founder {
+    background-color: $black;
+    color: $white;
+    padding: 100px 0;
+    @media (max-width: $vp_mobileLandscape) {
+        padding: 40px 0px;
+    }
+
+
+    .inner-container { 
+        
+        .content-wrapper {
+            display: flex;
+            gap: 100px;
+
+            @media (max-width: $vp_tabletLandscape) {
+                gap: 60px;
+            }
+
+            @media (max-width: $vp_mobileLandscape) {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .content-item__text {
+                position: relative;
+                align-self: center;
+                flex: 1.5;
+
+                .headlines {
+                    display: flex;
+                    flex-direction: column;
+               
+                }
+
+                .heading {
+                    @include typography(24px, 34px, 700, $white);
+                    margin: 50px 0;
+                    @media (max-width: $vp_mobileLandscape) {
+                        font-size: 14px;
+                        line-height: 24px;
+                        margin: 20px 0;;
+                    }
+                }
+                .sub-header {
+                    @include typography(18px, 36px, 700, $white);
+                    margin-bottom: 0;
+                    @media (max-width: $vp_mobileLandscape) {
+                        font-size: 16px;
+                        line-height: 24px;
+                    }
+                }
+
+                .descriptor {
+                    @include typography(18px, 36px, 400, $white);
+                    @media (max-width: $vp_mobileLandscape) {
+                        font-size: 12px;
+                    }
+                }
+
+            }
+
+            .content-item__image {
+                display: flex;
+                align-items: center;        
+    
+
+                img {
+                    margin-bottom: 20px;
+                    max-width: 500px;
+                    height: 350px;
+                    object-fit: cover;
+                    border-radius: 5px;
+
+                    @media (max-width: $vp_mobileLandscape) {
+                        object-position: top;
+                        width: 100%;
+                        height: 330px;
+                    }
+                }
+            }
+
+        }
+
+       .cta-wrapper {
+        text-align: right;
+        margin-top: 50px;
+        .cta-link-content {
+            background-color: $white;
+            color: $black;
+        }
+    }
+    }
+}

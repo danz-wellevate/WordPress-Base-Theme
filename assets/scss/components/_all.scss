@@ -1,0 +1,33 @@
+
+//COMPONENTS
+@import "header";
+@import "footer";
+@import "page";
+@import "single";
+
+//BLOCKS
+@import "blocks/header";
+@import "blocks/business-communication";
+@import "blocks/choose-wellevate";
+@import "blocks/collaboration-logos";
+@import "blocks/case-study";
+@import "blocks/wellevate-founder";
+@import "blocks/approach-table";
+@import "blocks/wellevate-services";
+@import "blocks/explore-pricing";
+@import "blocks/how-it-works";
+@import "blocks/wysiwyg";
+@import "blocks/services-header";
+@import "blocks/services-keyfeatures";
+@import "blocks/services-savetime";
+@import "blocks/services-testimony";
+@import "blocks/services-choices";
+@import "blocks/services-header-light";
+@import "blocks/services-step-process";
+@import "blocks/services-why-business-choose";
+@import "blocks/services-what-we-offer";
+@import "blocks/what-we-do";
+@import "blocks/about-us-core-values";
+
+//GENERATED CUSTOM BLOCKS
+@import "blocks/all"; 

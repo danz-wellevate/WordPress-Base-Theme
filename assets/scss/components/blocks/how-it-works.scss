@@ -1,0 +1,245 @@
+.block--custom-layout__how-it-works {
+    @include section-padding($gp_vertical_desktop, $gp_vertical_mobile, $gp_vertical_tablet);
+
+    .inner-container {
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+
+        @media (max-width: $vp_tabletLandscape) {
+            gap: 40px;
+        }
+
+        @media (max-width: $vp_mobileLandscape) {
+            gap: 30px;
+        }
+
+        .headlines {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .block-itemization-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+            .step-header-card {
+                background-color: $wellevate-advise;
+                border-radius: 5px;
+                display: flex;
+                padding: 0 25px;
+                align-items: center;
+                gap: 30px;
+                align-self: stretch;
+                height: 150px;
+
+                @media (max-width: $vp_mobileLandscape) {
+                    padding: 0 10px;
+                    gap: 20px;
+                    height: auto;       
+                    min-height: 150px;    
+                    align-items: center; 
+                    padding-bottom: 0;
+                }
+
+                .step-count {
+                    display: flex;
+                    align-items: flex-end; 
+                    height: 100%;
+                    width: 90px;
+
+                    svg {
+                        height: 80px;;
+                    }
+                    @media (max-width: $vp_mobileLandscape) {
+                        height: auto;
+                        align-self: flex-end;
+                        flex-shrink: 0;
+                        width: auto;
+
+                        svg {
+                            height: 43px;
+                            width: 50px;
+                        }
+                    }
+                
+                    span {
+                        position: relative;
+                        color: #000;
+                        font-family: "Visby CF";
+                        font-size: 120px;
+                        font-style: normal;
+                        font-weight: 700;
+                        bottom: 0;
+                        line-height: 67px;
+
+                        @media (max-width: $vp_tabletLandscape) {
+                            font-size: 100px;
+                            line-height: 57px;
+                        }
+                        @media (max-width: $vp_mobileLandscape) {
+                            font-size: 70px;
+                            line-height: 38px;
+                        }
+                    } 
+                }
+
+                .step-header-text {
+                display: flex;
+                flex-direction: column;
+                gap: 0;
+
+
+                .body_text {
+                    @media (max-width: $vp_mobileLandscape) {
+                    line-height: 24px;
+                    word-break: break-word;     
+                    hyphens: auto;              
+                    overflow-wrap: break-word; 
+                    }
+                }
+
+                @media (max-width: $vp_mobileLandscape) {
+                    padding: 15px 0;
+                    min-width: 0;  
+                    flex: 1;        
+                }
+                }
+            }
+        }
+
+
+        // .content-repeater {
+        //     display: grid;
+        //     grid-template-columns: repeat(2, 1fr);
+        //     grid-template-rows: 1fr;
+        //     grid-column-gap: 15px;
+        //     grid-row-gap: 15px;
+
+        //     @media (max-width: $vp_tabletLandscape) {
+        //         grid-column-gap: 10px;
+        //         grid-row-gap: 10px;
+        //     }
+
+        //     @media (max-width: $vp_mobileLandscape) {
+        //         grid-template-columns: repeat(1, 1fr);
+        //     }
+
+        //     .content-item {
+        //         display: flex;
+        //         border-radius: 5px;
+        //         flex-direction: row;
+        //         border: none !important;
+        //         position: relative;
+
+        //         @media (max-width: $vp_mobileLandscape) {
+        //             flex-direction: column;
+        //             align-items: stretch; // FIX: stretch children to fill card height
+        //         }
+
+        //         .content-item__inner-wrapper {
+        //             padding: 30px 20px 30px 20px;
+        //             padding-right: 100px;
+        //             height: 300px;
+        //             width: 100%;
+
+        //             @media (max-width: $vp_tabletLandscape) {
+        //                 padding-right: 90px;
+        //             }
+
+        //             @media (max-width: $vp_mobileLandscape) {
+        //                 height: auto;          // FIX: remove fixed height, let content define it
+        //                 min-height: 255px;     // FIX: keep visual minimum height
+        //                 padding: 20px 10px 70px 10px; // FIX: bottom padding reserves space for the SVG number
+        //                 padding-right: 110px;  // FIX: increased right padding to prevent text/number overlap
+        //             }
+
+        //             .content-item__icon {
+        //                 margin-bottom: 15px;
+
+        //                 img {
+        //                     max-width: 35px;
+        //                     height: auto;
+        //                     display: block;
+
+        //                     @media (max-width: $vp_mobileLandscape) {
+        //                         max-width: 25px;
+        //                     }
+        //                 }
+        //             }
+
+        //             .content-item__content {
+        //                 display: flex;
+        //                 flex-direction: column;
+        //                 gap: 15px;
+
+        //                 .content-item__content__text {
+        //                     .header_text {
+        //                         margin-bottom: 15px;
+
+        //                         @media (max-width: $vp_tabletLandscape) {
+        //                             margin-bottom: 10px;
+        //                         }
+
+        //                         @media (max-width: $vp_mobileLandscape) {
+        //                             margin-bottom: 10px;
+        //                         }
+        //                     }
+        //                 }
+        //             }
+        //         }
+
+        //         .content-item__count {
+        //             padding-right: 25px;
+        //             display: flex;
+        //             align-items: flex-end;
+        //             justify-content: end;
+        //             flex: 1;
+        //             position: absolute;
+        //             bottom: 0;
+        //             right: 0;
+
+        //             svg {
+        //                 height: 100px;
+        //                 width: auto;
+        //             }
+
+        //             @media (max-width: $vp_tabletLandscape) {
+        //                 svg {
+        //                     height: 90px;
+        //                 }
+        //             }
+
+        //             @media (max-width: $vp_mobileLandscape) {
+        //                 svg {
+        //                     height: 90px;
+        //                 }
+        //             }
+        //         }
+        //     }
+        // }
+
+        .cta-buttons-wrapper {
+            display: flex;
+            justify-content: flex-end;
+            gap: 20px;
+            flex-wrap: wrap;
+
+            @media (max-width: $vp_mobileLandscape) {
+                justify-content: flex-end;
+                gap: 15px;
+            }
+        }
+
+        .cta-wrapper {
+            margin-top: 50px;
+            text-align: right;
+            .cta-link-title {
+                background-color: #E6E6E6;
+                color: $black;
+            }
+        }
+    }
+}

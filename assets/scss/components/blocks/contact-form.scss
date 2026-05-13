@@ -1,0 +1,162 @@
+/* Contact Form Block Styles */
+.block--custom-layout__contact-form {
+  padding: 100px 0;
+
+  .main-header {
+    margin: 100px 0;
+    .header-section {
+      h2 {
+        @include typography(60px, $line-height: 70px, $font-weight: 700, $color: $black);
+        @media (max-width: $vp_tabletLandscape) {
+          @include typography(40px, $line-height: normal, $font-weight: 700, $color: $black);
+        }
+        @media (max-width: $vp_mobileLandscape) {
+          @include typography(26px, $line-height: normal, $font-weight: 700, $color: $black);
+        }
+      }
+      h3 {
+        @include typography(60px, $line-height: 70px, $font-weight: 700, $color: #C7C7C7);
+        @media (max-width: $vp_tabletLandscape) {
+          @include typography(40px, $line-height: normal, $font-weight: 700, $color: #C7C7C7);
+        }
+        @media (max-width: $vp_mobileLandscape) {
+          @include typography(26px, $line-height: normal, $font-weight: 700, $color: #C7C7C7);
+        }
+      }
+    }
+  }
+
+  .main-content {
+    border: 1px solid #C7C7C7;
+    border-radius: 10px;
+    overflow: hidden;
+    
+    .inner-container {
+      @include grid($columns: 2, $gap: 0px, $mobile-columns: 1, $mobile-gap: 0px);
+
+      .col {
+        &:first-child {
+          background-color: #E6E6E6;
+          padding: 50px;
+        }
+
+        .brand-logo {
+          margin-bottom: 10px;
+          max-width: 176px;
+        }
+
+        .ci-content {
+          .ci-header {
+            @include typography(24px, $line-height: 34px, $font-weight: 700, $color: $black);
+
+            @media (max-width: $vp_tabletLandscape) {
+              @include typography(20px, $line-height: normal, $font-weight: 700, $color: $black);
+            }
+            @media (max-width: $vp_mobileLandscape) {
+              @include typography(14px, $line-height: normal, $font-weight: 700, $color: $black);
+            }
+          }
+          .ci-subheader {
+            font-family: 'Aptos', sans-serif;
+            @include typography(18px, $line-height: normal, $font-weight: 400, $color: $black);
+            @media (max-width: $vp_tabletLandscape) {
+              @include typography(14px, $line-height: normal, $font-weight: 400, $color: $black);
+            }
+            @media (max-width: $vp_mobileLandscape) {
+              @include typography(12px, $line-height: normal, $font-weight: 400, $color: $black);
+            }
+          }
+        }
+
+        .divider {
+          height: 1px;
+          width: 100%;
+          background-color: $black;
+          margin: 30px 0;
+        }
+
+        .contact-details {
+          .contact-detail-item {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            margin-bottom: 20px;
+
+            .contact-text {
+              font-family: 'Aptos', sans-serif;
+              font-weight: 400;
+              @media (max-width: $vp_tabletLandscape) {
+                @include typography(14px, $line-height: normal, $font-weight: 400, $color: $black);
+              }
+              @media (max-width: $vp_mobileLandscape) {
+                @include typography(12px, $line-height: normal, $font-weight: 400, $color: $black);
+              }
+            }
+          }
+        }
+
+        .social-links {
+          display: flex;
+          justify-content: flex-end;
+          gap: 10px;
+          margin-top: 60px;
+          
+          .social-media-icons {
+            a {
+              color: #868686;
+              font-size: 14px;
+              font-weight: 400;
+
+              &:hover {
+                svg {
+                  path {
+                    fill: $black;
+                    transition: fill 0.3s ease;
+                  }
+                }
+              }
+
+            }
+          }
+
+        }
+
+        .form-wrapper {
+          padding: 50px 20px;
+          .form-header {
+            h3 {
+              @include typography(24px, $line-height: 34px, $font-weight: 700, $color: $black);
+                @media (max-width: $vp_tabletLandscape) {
+                  @include typography(20px, $line-height: normal, $font-weight: 400, $color: $black);
+                }
+                @media (max-width: $vp_mobileLandscape) {
+                  @include typography(14px, $line-height: normal, $font-weight: 400, $color: $black);
+                }
+              }
+            p {
+              @include typography(18px, $line-height: normal, $font-weight: 400, $color: $black);
+                @media (max-width: $vp_tabletLandscape) {
+                  @include typography(14px, $line-height: normal, $font-weight: 400, $color: $black);
+                }
+                @media (max-width: $vp_mobileLandscape) {
+                  @include typography(12px, $line-height: normal, $font-weight: 400, $color: $black);
+                }
+            }
+          }
+
+          .form-shortcode {
+            margin-top: 30px;
+
+            .custom-forminator-wrapper {
+              display: flex;
+              justify-content: end;
+            }
+          }
+        }
+
+
+      }
+    }
+  }
+
+}

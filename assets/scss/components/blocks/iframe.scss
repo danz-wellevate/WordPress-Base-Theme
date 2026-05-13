@@ -1,0 +1,13 @@
+/* Iframe Block Styles */
+.block--custom-layout__iframe {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden; /* Prevent scroll-jumps */
+  position: relative;
+  iframe {
+    width: 100%;
+    height: 100vh;
+    border: none;
+    touch-action: manipulation;
+  }
+}

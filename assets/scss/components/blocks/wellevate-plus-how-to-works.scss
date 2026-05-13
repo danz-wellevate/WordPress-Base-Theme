@@ -1,0 +1,243 @@
+/* Wellevate Plus How To Works Block Styles */
+.block--custom-layout__wellevate-plus-how-to-works {
+
+  .headlines {
+    .title_text {
+      margin-bottom: 10px;
+      @media (max-width: 767px) {
+        margin-bottom: 0px;
+      }
+    }
+    .subtitle_text {
+      margin-bottom: 60px;
+    }
+  }
+
+
+  .main-content {
+    display: flex;
+    flex-direction: column;
+   
+
+    .how-to-toggle-gallery {
+      display: flex;
+      gap: 30px;
+
+      .col {
+        display: flex;
+        justify-content: space-between;
+        flex: 1;
+        padding: 0;
+
+        &:nth-child(2) {
+          flex-direction: column;
+          gap: 15px;
+        }
+      }
+    }
+
+    .cta-btn-desktop {
+      margin-left: auto;
+      margin-top: 60px;
+    }
+  }
+
+  .image-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 555px;
+    height: 238px;
+    overflow: hidden;
+    border-radius: 12px;
+  }
+
+  .how-to-img-item {
+    background-color: #454545;
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .how-to-img-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .how-to-img-item.active {
+    opacity: 1;
+    pointer-events: all;
+  }
+
+  .step-wrapper {
+    .step-image-mobile {
+      display: none;
+    }
+  }
+
+  .grid-item {
+    display: flex;
+    cursor: pointer;
+    transition: all 0.3s;
+    background-color: #E6E6E6;
+    padding: 0 20px;
+    border-radius: 5px;
+    gap: 30px;
+
+    .step-number {
+      svg path {
+        fill: black; 
+      }
+    }
+
+    &.active {
+      background: #454545;
+
+      .step-number {
+        svg path {
+          fill: white; 
+        }
+      }
+
+      .step-content {
+        h3 {
+          color: $white;
+        }
+      }
+    }
+
+    .step-number {
+      display: flex;
+      align-items: flex-end; 
+    }
+    
+    .step-content {
+      padding: 20px 0;
+      h3 {
+        @include typography(18px, $line-height: 28px, $font-weight: 700, $color: $black);
+        margin-bottom: 0;
+      }
+    }
+  }
+
+ 
+  @media (min-width: 768px) and (max-width: 1024px) {
+    .subtitle_text {
+      margin-bottom: 40px;
+    }
+
+    .main-content {
+      .cta-btn-desktop {
+        margin-top: 60px;
+      }
+    }
+
+    .image-wrapper {
+      max-width: 385.5px;
+      height: 270px;
+    }
+
+    .grid-item {
+      .step-content {
+        h3 {
+          @include typography(14px, $line-height: 24px, $font-weight: 700, $color: $black);
+        }
+      }
+    } 
+  }
+
+  // Mobile styles
+  @media (max-width: 767px) {
+    .subtitle_text {
+      margin-bottom: 40px;
+    }
+
+    .main-content {
+      .how-to-toggle-gallery {
+        flex-direction: column;
+        gap: 0;
+
+        .col {
+          &:nth-child(1) {
+            display: none;
+          }
+
+          &:nth-child(2) {
+            gap: 30px;
+          }
+        }
+      }
+    
+      .cta-btn-desktop.lg { 
+        margin-top: 40px;
+        margin-left: auto;
+        display: block;
+        width: fit-content;
+        
+      
+        font-size: 12px !important;
+        line-height: 26px !important;
+        
+        .btn-text {
+          font-size: 12px !important;
+          line-height: 26px !important;
+        }
+      }
+    }
+
+    .step-wrapper {
+      .step-image-mobile {
+        display: block;
+        width: 100%;
+        height: 200px;
+        border-radius: 8px;
+        overflow: hidden;
+        margin-top: 15px;
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+    }
+
+    .grid-item {
+      gap: 25px;
+      padding: 20px 20px 0px 20px;
+
+     
+      .step-number {
+        padding-bottom: 00px;
+      }
+
+      .step-content {
+        padding: 0;
+        padding-bottom: 20px; 
+        
+        h3 {
+          @include typography(14px, $line-height: 24px, $font-weight: 700, $color: $black);
+        }
+      }
+    }
+  }
+ 
+  @media (max-width: 767px) {
+    .grid-item .step-number {
+      align-items: flex-end !important; 
+    }
+  }
+
+  @media (max-width: 680px) {
+    .main-content .cta-btn-desktop.lg { 
+      font-size: 12px !important;
+      line-height: 26px !important;
+      
+      .btn-text {
+        font-size: 16px !important;
+        line-height: 26px !important;
+      }
+    }
+  }
+}

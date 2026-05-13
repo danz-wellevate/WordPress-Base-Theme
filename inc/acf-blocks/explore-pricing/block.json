@@ -1,0 +1,24 @@
+{
+    "name": "acf/explore-pricing",
+    "title": "Explore Pricing",
+    "description": "Theme styled Explore Pricing block.",
+    "category": "custom-layout",
+    "icon": "text",
+    "keywords": ["explore-pricing", "services", "pricing"],
+    "acf": {
+        "mode": "auto",
+        "renderTemplate": "explore-pricing.php"
+    },
+    "align": "full",
+    "supports" : {
+        "anchor" : true
+    },
+    "example": {
+        "attributes": {
+            "mode" : "preview",
+            "data" : {
+                "preview_image" : "explore-pricing/preview.jpg"
+            }
+        }
+    }
+}

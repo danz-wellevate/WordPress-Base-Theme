@@ -1,0 +1,24 @@
+{
+    "name": "acf/services-step-process",
+    "title": "Services Step Process",
+    "description": "Theme styled Step Process block.",
+    "category": "custom-layout",
+    "icon": "text",
+    "keywords": ["services-step-process", "services", "pricing"],
+    "acf": {
+        "mode": "auto",
+        "renderTemplate": "services-step-process.php"
+    },
+    "align": "full",
+    "supports" : {
+        "anchor" : true
+    },
+    "example": {
+        "attributes": {
+            "mode" : "preview",
+            "data" : {
+                "preview_image" : "services-step-process/preview.jpg"
+            }
+        }
+    }
+}

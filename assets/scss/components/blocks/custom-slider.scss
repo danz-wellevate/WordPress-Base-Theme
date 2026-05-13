@@ -1,0 +1,216 @@
+/* Custom Slider Block Styles */
+.block--custom-layout__custom-slider {
+     @include section-padding(
+          $gp_vertical_desktop,
+          $gp_vertical_mobile,
+          $gp_vertical_tablet
+     );
+
+     p,
+     h2 {
+          margin: 0;
+     }
+
+     .swiper-nav {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 15px; // space between each element (prev, dots, next)
+          margin-top: 20px;
+          position: relative;
+
+          // pagination in the middle
+          .swiper-pagination {
+               position: static !important; // remove Swiper’s default absolute positioning
+               display: flex;
+               align-items: center;
+               justify-content: center;
+          }
+
+          // reset Swiper default arrow positioning
+          .swiper-button-prev,
+          .swiper-button-next {
+               position: static !important;
+               margin: 0;
+               top: auto;
+               left: auto;
+               right: auto;
+               bottom: auto;
+               cursor: pointer;
+               display: flex;
+               align-items: center;
+               justify-content: center;
+
+               // remove Swiper's built-in arrow icons
+               &::after {
+                    display: none !important;
+                    content: none !important;
+               }
+
+               svg {
+                    width: 18px;
+                    height: 16px;
+                    transition:
+                         transform 0.2s ease,
+                         fill 0.2s ease;
+
+                    path {
+                         fill: #868686;
+                         transition: fill 0.2s ease;
+                    }
+               }
+
+               &:hover svg path {
+                    fill: #000;
+               }
+
+               &.swiper-button-prev:hover svg {
+                    transform: translateX(-2px);
+               }
+
+               &.swiper-button-next:hover svg {
+                    transform: translateX(2px);
+               }
+          }
+     }
+     .swiper-horizontal > .swiper-pagination-bullets,
+     .swiper-pagination-bullets.swiper-pagination-horizontal,
+     .swiper-pagination-custom,
+     .swiper-pagination-fraction {
+          bottom: var(--swiper-pagination-bottom, 8px);
+          top: var(--swiper-pagination-top, auto);
+          left: 0;
+          width: auto !important;
+          position: static !important;
+          margin: 0;
+     }
+
+     .background {
+          @media (max-width: $vp_mobileLandscape) {
+               background-color: $wellevate-advise;
+          }
+     }
+
+     .wrapper {
+          margin-top: 60px;
+          .content-repeater {
+               .content-item {
+                    background-color: $wellevate-advise;
+                    display: flex;
+                    flex-direction: column;
+                    padding: 30px;
+                    height: auto;
+                    border-radius: 5px;
+                    @media (max-width: $vp_tabletLandscape) {
+                         padding: 40px;
+                    }
+
+                    @media (max-width: $vp_mobileLandscape) {
+                         flex-wrap: wrap;
+                         flex-direction: column;
+                         padding: 40px 0px;
+                    }
+
+                    .content-item__image {
+                         display: flex;
+                         align-items: center;
+                         justify-content: center;
+                         margin-bottom: 30px;
+                         img {
+                              width: 100%;
+                              height: 450px;
+                              object-fit: cover;
+                              @media (max-width: $vp_tabletLandscape) {
+                                   width: 250px;
+                                   height: 350px;
+                                   flex-shrink: 0;
+                              }
+                              @media (max-width: $vp_mobileLandscape) {
+                                   width: 100%;
+                                   height: 330px;
+                                   flex-shrink: 0;
+                              }
+                         }
+                         @media (max-width: $vp_mobileLandscape) {
+                              margin-right: 0;
+                              margin-bottom: 30px;
+                         }
+                    }
+
+                    .content-item__text {
+                        flex: 2;
+                        position: relative;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-between;
+                        align-items: flex-start;
+
+                         img {
+                            height: 70px;
+                            margin-bottom: 30px;
+                            @media (max-width: $vp_mobileLandscape) {
+                                max-width: 50%;
+                                height: auto;
+                            }
+                         }
+
+                         .text_wrapper {
+                              display: flex;
+                              flex-direction: column;
+                              justify-content: space-between;
+                              gap: 50px;
+                              height: 100%;
+
+                              @media (max-width: $vp_tabletLandscape) {
+                                   margin-top: 20px;
+                                   gap: 40px;
+                              }
+                              @media (max-width: $vp_mobileLandscape) {
+                                   margin-top: 15px;
+                                   gap: 15px;
+                              }
+                         }
+
+                         .cta-view {
+                              @include view-button;
+                              position: absolute;
+                              bottom: 0;
+                              right: 0;
+
+                              @media (max-width: $vp_mobileLandscape) {
+                                   font-size: 20px;
+                                   position: relative;
+                                   margin-top: 30px;
+
+                                   svg {
+                                        height: 16px;
+                                        width: 16px;
+                                        margin-left: 15px;
+                                   }
+
+                                   svg path {
+                                        fill: $black;
+                                   }
+                              }
+
+                              &:hover {
+                                   color: $blue;
+                                   text-decoration: none;
+                                   .svg path {
+                                        fill: $blue;
+                                   }
+                              }
+                         }
+                    }
+               }
+          }
+     }
+
+     .cta-wrapper {
+          text-align: right;
+          .cta-link-content {
+               background-color: $white;
+               color: $black;
+          }
+     }
+}

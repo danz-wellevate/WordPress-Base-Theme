@@ -1,0 +1,26 @@
+{
+  "name": "acf/wellevate-plus-how-to-works",
+  "title": "Wellevate Plus How To Works",
+  "description": "Wellevate Plus How To Works block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "wellevate-plus-how-to-works"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/wellevate-plus-how-to-works/wellevate-plus-how-to-works.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/wellevate-plus-how-to-works/preview.jpg"
+      }
+    }
+  }
+}

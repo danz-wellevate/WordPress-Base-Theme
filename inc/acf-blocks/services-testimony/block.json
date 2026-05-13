@@ -1,0 +1,24 @@
+{
+    "name": "acf/services-testimony",
+    "title": "Services Testimony",
+    "description": "Theme styled Testimony block.",
+    "category": "custom-layout",
+    "icon": "text",
+    "keywords": ["services-testimony", "text", "rich text"],
+    "acf": {
+        "mode": "auto",
+        "renderTemplate": "services-testimony.php"
+    },
+    "align": "full",
+    "supports" : {
+        "anchor" : true
+    },
+    "example": {
+        "attributes": {
+            "mode" : "preview",
+            "data" : {
+                "preview_image" : "services-testimony/preview.jpg"
+            }
+        }
+    }
+}

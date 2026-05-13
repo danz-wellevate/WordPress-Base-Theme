@@ -1,0 +1,26 @@
+{
+  "name": "acf/our-services-design",
+  "title": "Our Services Design",
+  "description": "Our Services Design block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "our-services-design"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/our-services-design/our-services-design.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/our-services-design/preview.jpg"
+      }
+    }
+  }
+}

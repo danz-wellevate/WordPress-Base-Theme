@@ -1,0 +1,26 @@
+{
+  "name": "acf/video-player",
+  "title": "Video Player",
+  "description": "Video Player block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "video-player"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/video-player/video-player.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/video-player/preview.jpg"
+      }
+    }
+  }
+}

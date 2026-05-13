@@ -1,0 +1,24 @@
+{
+    "name": "acf/wellevate-services",
+    "title": "Wellevate Services",
+    "description": "Theme styled Wellevate Services block.",
+    "category": "custom-layout",
+    "icon": "text",
+    "keywords": ["wellevate-services", "text", "rich text"],
+    "acf": {
+        "mode": "auto",
+        "renderTemplate": "wellevate-services.php"
+    },
+    "align": "full",
+    "supports" : {
+        "anchor" : true
+    },
+    "example": {
+        "attributes": {
+            "mode" : "preview",
+            "data" : {
+                "preview_image" : "wellevate-services/preview.jpg"
+            }
+        }
+    }
+}

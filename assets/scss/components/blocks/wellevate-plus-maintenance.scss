@@ -1,0 +1,34 @@
+/* Wellevate Plus Maintenance Block Styles */
+.block--custom-layout__wellevate-plus-maintenance {
+  padding: 100px 0;
+
+  .headlines {
+    margin-bottom: 40px;
+    .header_text {
+      margin-bottom: 15px;
+    }
+  }
+
+  .main-content {
+    .key-points {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: 1fr;
+      grid-column-gap: 30px;
+      grid-row-gap: 30px;
+      @media (max-width: $vp_mobileLandscape) {
+        grid-template-columns: repeat(1, 1fr);
+      }
+      .item {
+
+        svg {
+          margin-bottom: 20px;
+        }
+        .content-header {
+          margin-bottom: 10px;
+          font-weight: 700;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "acf/about-us-core-values",
+  "title": "About Us Core Values",
+  "description": "About Us Core Values block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "about-us-core-values"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/about-us-core-values/about-us-core-values.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/about-us-core-values/preview.jpg"
+      }
+    }
+  }
+}

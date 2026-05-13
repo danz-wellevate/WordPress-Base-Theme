@@ -1,0 +1,26 @@
+{
+  "name": "acf/what-does-wellevate-do",
+  "title": "What Does Wellevate Do",
+  "description": "What Does Wellevate Do block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "what-does-wellevate-do", "text", "rich text"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/what-does-wellevate-do/what-does-wellevate-do.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/what-does-wellevate-do/preview.jpg"
+      }
+    }
+  }
+}

@@ -1,0 +1,292 @@
+#single-wrapper {
+    margin-top: 150px;
+
+    @media (max-width: $vp_mobileLandscape) {
+        margin-top: 100px;
+    }
+
+    .headline  {
+        margin-bottom: 30px;
+        .cat-title {
+            background-color: #F2F2F2;
+            padding: 10px 18px;
+            border-radius: 5px;
+            width: fit-content;
+            margin-bottom: 25px;
+            font-weight: 400;
+        }
+        h1 {
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+        .body_text {
+            margin-bottom: 15px;
+        }
+    }
+
+    .author {
+        .flex {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 60px;
+
+            .col {
+                width: auto;
+                flex-grow: unset;
+                flex-basis: unset;
+                padding: 0;
+
+                p {
+                    font-family: 'Aptos', serif;
+                    color: #868686;
+
+                    @media (max-width: $vp_mobileLandscape) {
+                        font-size: 12px;
+                    }
+
+                    &.author-name {
+                        color: #000;
+                    }
+                }
+
+                .author-info-wrapper {
+                    font-family: 'Aptos', serif;
+                    display: flex;
+                    align-items: center;
+                    gap: 15px;
+
+                    .author-avatar {
+                        height: 51px;
+                        width: 51px;
+                        border-radius: 50%;
+                        overflow: hidden;
+                        object-fit: cover;
+
+                        @media (max-width: $vp_mobileLandscape) {
+                            height: 32px;
+                            width: 32px;
+                        }
+
+                        img {
+                            max-width: 100%;
+                            height: 100%;
+                            object-fit: cover;
+                        }
+                    }
+
+                }
+            }
+        }
+    }
+
+    .content-info {
+        display: flex;
+        flex-direction: row;
+        gap: 60px;
+
+        @media (max-width: $vp_tabletLandscape) {
+            flex-direction: column;
+        }
+
+        .col {
+            padding: 0;
+
+            &:nth-child(1) {
+                margin-bottom: 30px;
+                flex: 2;
+
+                .main-content {
+                    h2 {
+                        @include responsive-text($header_desktop, $header_tablet, $header_mobile, "Visby CF", $black, 700);
+                        margin-bottom: 30px;
+                    }
+                    p {
+                        margin-bottom: 40px;
+                    }
+                }
+            }
+            &:nth-child(2) {
+                flex: 1;
+                    .sidebar-header {
+                        margin-bottom: 30px;
+                        p {
+                            margin-top: 0;
+                            margin-bottom: 30px;
+                            font-weight: 700;
+                        }
+                    }
+
+                .shareables {
+                    margin-bottom: 60px;
+                    
+
+                    .share-wrap {
+                        display: flex;
+                        gap: 15px;
+
+                        .share-btn {
+                            height: 40px;
+                            width: 40px;
+                            border: 1px solid #F2F2F2;
+                            border-radius: 5px;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+
+                            &:hover {
+                                text-decoration: none;
+                                border: 1px solid transparent;
+                                background-color: #000;
+                                i {
+                                    color: #F2F2F2;
+                                }
+                            }
+                                
+                            i {
+                                font-size: 22px;
+                                color: #868686;
+                            }
+                        }
+                    }
+                }
+
+                .recent-posts-wrapper {
+                    .recent-post-item {
+                        border: 1px solid #F2F2F2;
+                        border-radius: 5px;
+                        margin-bottom: 15px;
+                        padding: 15px;
+
+                        // &:hover {
+                        //     transition: background-color 0.3s ease;
+                        // }
+
+                        a {
+                            display: flex;
+                            gap: 15px;
+
+
+                            .post-image {
+                                width: 120px;
+                                height: 104px;
+
+                                img {
+                                    width: 100%;
+                                    height: 100%;
+                                    object-fit: cover;
+                                }
+                            }
+
+                            .post-details {
+                                width: 100%;
+                                display: flex;
+                                flex-direction: column;
+                                justify-content: center;
+                                flex: 1;
+
+                                .post-inner-details {
+                                    display: flex;
+                                    justify-content: space-between;
+                                    align-items: center;
+                                    margin-bottom: 10px;
+
+                                    .cat-title {
+                                        padding: 5px 10px;
+                                        border-radius: 5px;
+                                        color: #000;
+                                    }
+                                    .cat {
+                                        &--advise {
+                                            background-color: #F2F2F2;
+                                        }
+                                        &--engage {
+                                            background-color: #D9D9D9;
+                                        }
+                                        &--design {
+                                            background-color: #B6B6B6;
+                                        }
+                                        &--plus {
+                                            background-color: #454545;
+                                            color: #FFF;
+                                        }
+
+                                        &--advise-de {
+                                            background-color: #F2F2F2;
+                                        }
+                                        &--engage-de {
+                                            background-color: #D9D9D9;
+                                        }
+                                        &--design-de {
+                                            background-color: #B6B6B6;
+                                        }
+                                        &--plus-de {
+                                            background-color: #454545;
+                                            color: #FFF;
+                                        }
+                                    }
+
+                                    .date {
+                                        color: #434343;
+                                    }
+                                }
+
+                                p {
+                                    margin: 0;
+                                    &.post-title {
+                                        color: #000000;
+                                        font-weight: 700;
+                                    }
+                                    &.post-excerpt {
+                                        color: #434343;
+                                    }
+                                }
+                            }
+
+                            &:hover {
+                                text-decoration: none;
+                            }
+                        }
+
+
+                    }
+                }
+            }
+
+            
+        }
+    }
+
+    .post-navigation {
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        margin-top: 60px;
+
+        .nav-btn {
+            color: #868686;
+            padding: 10px 20px;
+            text-decoration: none;
+            transition: 0.2s ease;
+
+            @media (max-width: $vp_mobileLandscape) {
+                padding: 0;
+                font-size: 12px;
+            }
+
+            &:hover {
+                color: #000;
+            }
+
+            &.disabled {
+                opacity: 0.4;
+                pointer-events: none;
+                cursor: not-allowed;
+            }
+
+        }
+
+    }
+
+
+}

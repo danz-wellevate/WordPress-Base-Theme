@@ -1,0 +1,26 @@
+{
+  "name": "acf/wellevate-plus-our-services",
+  "title": "Wellevate Plus Our Services",
+  "description": "Wellevate Plus Our Services block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "wellevate-plus-our-services"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/wellevate-plus-our-services/wellevate-plus-our-services.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/wellevate-plus-our-services/preview.jpg"
+      }
+    }
+  }
+}

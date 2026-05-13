@@ -1,0 +1,26 @@
+{
+  "name": "acf/grid-article",
+  "title": "Grid Article",
+  "description": "Grid Article block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "grid-article"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/grid-article/grid-article.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/grid-article/preview.jpg"
+      }
+    }
+  }
+}

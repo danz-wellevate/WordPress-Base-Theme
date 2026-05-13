@@ -1,0 +1,26 @@
+{
+  "name": "acf/faqs",
+  "title": "Faqs",
+  "description": "Faqs block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "faqs"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/faqs/faqs.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/faqs/preview.jpg"
+      }
+    }
+  }
+}

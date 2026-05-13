@@ -1,0 +1,26 @@
+{
+  "name": "acf/service-credit",
+  "title": "Service Credit",
+  "description": "Service Credit block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "service-credit"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/service-credit/service-credit.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/service-credit/preview.jpg"
+      }
+    }
+  }
+}

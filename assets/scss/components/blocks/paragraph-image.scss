@@ -1,0 +1,33 @@
+/* Paragraph Image Block Styles */
+.block--custom-layout__paragraph-image {
+  @include section-padding($gp_vertical_desktop, $gp_vertical_mobile, $gp_vertical_tablet);
+
+  .content-wrapper {
+    display: flex;
+    align-items: center;
+    margin-top: 60px;
+    gap: 100px;
+
+    img {
+      width: 300px;
+      height: auto;
+      border-radius: 5px;
+      object-fit: cover;
+      object-position: center;
+      aspect-ratio: 1/1;
+      @media (max-width: $vp_tabletLandscape) {
+        width: 304px;
+      }
+      @media (max-width: $vp_mobileLandscape) {
+        width: 100%;
+      }
+    }
+    @media (max-width: $vp_tabletLandscape) {
+      margin-top: 40px;
+      gap: 40px;
+    }
+    @media (max-width: $vp_mobileLandscape) {
+      flex-direction: column;
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "acf/contact-form",
+  "title": "Contact Form",
+  "description": "Contact Form block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "contact-form"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/contact-form/contact-form.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/contact-form/preview.jpg"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "acf/job-listings",
+  "title": "Job Listings",
+  "description": "Job Listings block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "job-listings"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/job-listings/job-listings.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/job-listings/preview.jpg"
+      }
+    }
+  }
+}

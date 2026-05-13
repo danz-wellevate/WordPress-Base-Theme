@@ -1,0 +1,26 @@
+{
+  "name": "acf/coming-soon-console",
+  "title": "Coming Soon Console",
+  "description": "Coming Soon Console block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "coming-soon-console"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/coming-soon-console/coming-soon-console.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/coming-soon-console/preview.jpg"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+    "name": "acf/services-savetime",
+    "title": "Service Save Time",
+    "description": "Theme styled Save Time block.",
+    "category": "custom-layout",
+    "icon": "text",
+    "keywords": ["services-savetime", "text", "rich text"],
+    "acf": {
+        "mode": "auto",
+        "renderTemplate": "services-savetime.php"
+    },
+    "align": "full",
+    "supports" : {
+        "anchor" : true
+    },
+    "example": {
+        "attributes": {
+            "mode" : "preview",
+            "data" : {
+                "preview_image" : "services-savetime/preview.jpg"
+            }
+        }
+    }
+}

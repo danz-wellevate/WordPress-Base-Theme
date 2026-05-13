@@ -1,0 +1,26 @@
+{
+  "name": "acf/wellevate-plus-maintenance",
+  "title": "Wellevate Plus Maintenance",
+  "description": "Wellevate Plus Maintenance block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "wellevate-plus-maintenance"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/wellevate-plus-maintenance/wellevate-plus-maintenance.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/wellevate-plus-maintenance/preview.jpg"
+      }
+    }
+  }
+}

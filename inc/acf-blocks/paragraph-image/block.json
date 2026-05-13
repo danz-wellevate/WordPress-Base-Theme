@@ -1,0 +1,26 @@
+{
+  "name": "acf/paragraph-image",
+  "title": "Paragraph Image",
+  "description": "Paragraph Image block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "paragraph-image"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/paragraph-image/paragraph-image.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/paragraph-image/preview.jpg"
+      }
+    }
+  }
+}

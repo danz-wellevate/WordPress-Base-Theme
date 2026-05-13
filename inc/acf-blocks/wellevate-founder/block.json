@@ -1,0 +1,24 @@
+{
+    "name": "acf/wellevate-founder",
+    "title": "Wellevate Founder - Markus Wellstein",
+    "description": "Theme styled Wellevate Founder block.",
+    "category": "custom-layout",
+    "icon": "text",
+    "keywords": ["wellevate-founder", "text", "rich text"],
+    "acf": {
+        "mode": "auto",
+        "renderTemplate": "wellevate-founder.php"
+    },
+    "align": "full",
+    "supports" : {
+        "anchor" : true
+    },
+    "example": {
+        "attributes": {
+            "mode" : "preview",
+            "data" : {
+                "preview_image" : "wellevate-founder/preview.jpg"
+            }
+        }
+    }
+}

@@ -1,0 +1,272 @@
+/* Coming Soon Console Block Styles */
+.block--custom-layout__coming-soon-console {
+  padding: 100px 0;
+
+  .headlines {
+    .title_text {
+      margin-bottom: 60px;
+      @media (max-width: $vp_mobileLandscape) {
+        margin-bottom: 30px;
+      }
+    }
+
+    .body_text {
+      margin-bottom: 60px;
+      @media (max-width: $vp_mobileLandscape) {
+        margin-bottom: 30px;
+      }
+    }
+  }
+
+  .how-it-works__wrapper {
+    margin-top: 60px;
+
+      .header_text {
+
+        &.section-header {
+          margin-bottom: 30px;
+        }
+        
+      }
+
+      .block-itemization-wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        
+        .step-header-card {
+          background-color: #E6E6E6;
+          border-radius: 5px;
+          display: flex;
+          padding: 0 50px;
+          align-items: center;
+          gap: 30px;
+          align-self: stretch;
+          height: 150px;
+
+            @media (max-width: $vp_mobileLandscape) {
+                padding: 0 10px;
+                gap: 20px;
+                height: auto;       
+                min-height: 150px;    
+                align-items: center; 
+                padding-bottom: 0;
+            }
+
+            .step-count {
+                display: flex;
+                align-items: flex-end; 
+                height: 100%;
+                width: 90px;
+
+                svg {
+                    height: 80px;;
+                }
+                @media (max-width: $vp_mobileLandscape) {
+                    height: auto;
+                    align-self: flex-end;
+                    flex-shrink: 0;
+                    width: auto;
+
+                    svg {
+                        height: 43px;
+                        width: 50px;
+                    }
+                }
+            
+                span {
+                    position: relative;
+                    color: #000;
+                    font-family: "Visby CF";
+                    font-size: 120px;
+                    font-style: normal;
+                    font-weight: 700;
+                    bottom: 0;
+                    line-height: 67px;
+
+                    @media (max-width: $vp_tabletLandscape) {
+                        font-size: 100px;
+                        line-height: 57px;
+                    }
+                    @media (max-width: $vp_mobileLandscape) {
+                        font-size: 70px;
+                        line-height: 38px;
+                    }
+                } 
+            }
+
+            .step-header-text {
+              display: flex;
+              flex-direction: column;
+              gap: 0;
+
+
+            .body_text {
+                @media (max-width: $vp_mobileLandscape) {
+                line-height: 24px;
+                word-break: break-word;     
+                hyphens: auto;              
+                overflow-wrap: break-word; 
+                }
+            }
+
+            @media (max-width: $vp_mobileLandscape) {
+                padding: 15px 0;
+                min-width: 0;  
+                flex: 1;        
+            }
+            }
+        }
+    }
+
+    .repeater-list {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: 1fr;
+      grid-column-gap: 15px;
+      grid-row-gap: 0px;
+
+      @media (max-width: $vp_mobileLandscape) {
+        grid-template-columns: 1fr;
+        grid-row-gap: 15px;
+      }
+
+      .item {
+        display: flex;
+        flex-direction: column;
+        background-color: #E6E6E6;
+        height: 282px;
+        padding: 30px;
+        position: relative;
+
+        @media (max-width: $vp_tabletLandscape) {
+          height: auto;      
+          min-height: 182px;   
+          padding-bottom: 80px; 
+        }
+
+        .body_text {
+          word-break: break-word;    
+          hyphens: auto;             
+          overflow-wrap: break-word; 
+
+          .step-count {
+            position: absolute;
+            bottom: 0;
+            right: 30px;
+
+            span {
+              position: relative;
+              color: #000;
+              font-family: "Visby CF";
+              font-size: 120px;
+              font-style: normal;
+              font-weight: 700;
+              bottom: 0;
+              line-height: 67px;
+
+              @media (max-width: $vp_tabletLandscape) {
+                font-size: 100px;
+                line-height: 57px;
+              }
+              @media (max-width: $vp_mobileLandscape) {
+                font-size: 70px;
+                line-height: 38px;
+              }
+            }
+          }
+        }
+
+        @media (max-width: $vp_mobileLandscape) {
+          height: 200px;
+          svg {
+            width: 30px;
+            height: 30px;
+            margin-bottom: 10px;
+          }
+        }
+      }
+    }
+  }
+
+  .why-it-matters__wrapper {
+    margin-top: 60px;
+
+    .header_text {
+      margin-bottom: 30px;
+    }
+
+
+
+
+
+    .repeater-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: 1fr;
+      grid-column-gap: 15px;
+      grid-row-gap: 15px;
+
+      @media (max-width: $vp_mobileLandscape) {
+        svg {
+          height: 30px;
+          width: 30px;
+        }
+        grid-template-columns: 1fr;
+      }
+
+      .item {
+        display: flex;
+        flex-direction: column;
+        border: 1px solid #C7C7C7;
+        border-radius: 5px;
+        gap: 30px;
+        padding: 30px;
+        position: relative;
+
+        @media (max-width: $vp_tabletLandscape) {
+          padding-bottom: 80px; 
+        }
+
+        .svg-wrapper {
+          img {
+            max-width: 44px;
+          }
+        }
+
+        .body_text {
+          word-break: break-word;   
+          hyphens: auto;             
+          overflow-wrap: break-word;  
+
+          .step-count {
+            position: absolute;
+            bottom: 0;
+            right: 30px;
+
+            span {
+              position: relative;
+              color: #000;
+              font-family: "Visby CF";
+              font-size: 120px;
+              font-style: normal;
+              font-weight: 700;
+              bottom: 0;
+              line-height: 67px;
+
+              @media (max-width: $vp_tabletLandscape) {
+                font-size: 100px;
+                line-height: 57px;
+              }
+              @media (max-width: $vp_mobileLandscape) {
+                font-size: 70px;
+                line-height: 38px;
+                bottom: -4px !important;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

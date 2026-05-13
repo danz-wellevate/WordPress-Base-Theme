@@ -1,0 +1,24 @@
+{
+    "name": "acf/header",
+    "title": "Header",
+    "description": "Theme styled Header block.",
+    "category": "custom-layout",
+    "icon": "text",
+    "keywords": ["header", "banner", "hero"],
+    "acf": {
+        "mode": "auto",
+        "renderTemplate": "header.php"
+    },
+    "align": "full",
+    "supports" : {
+        "anchor" : true
+    },
+    "example": {
+        "attributes": {
+            "mode" : "preview",
+            "data" : {
+                "preview_image" : "wysiwyg/preview.jpg"
+            }
+        }
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "name": "acf/services-header-light",
+    "title": "Services Header Light",
+    "description": "Theme styled Services Header Light block.",
+    "category": "custom-layout",
+    "icon": "text",
+    "keywords": ["services-header-light", "banner", "hero"],
+    "acf": {
+        "mode": "auto",
+        "renderTemplate": "services-header-light.php"
+    },
+    "align": "full",
+    "supports" : {
+        "anchor" : true
+    },
+    "example": {
+        "attributes": {
+            "mode" : "preview",
+            "data" : {
+                "preview_image" : "wysiwyg/preview.jpg"
+            }
+        }
+    }
+}

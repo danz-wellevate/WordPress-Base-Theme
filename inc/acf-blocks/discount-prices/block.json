@@ -1,0 +1,26 @@
+{
+  "name": "acf/discount-prices",
+  "title": "Discount Prices",
+  "description": "Discount Prices block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "discount-prices"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/discount-prices/discount-prices.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/discount-prices/preview.jpg"
+      }
+    }
+  }
+}

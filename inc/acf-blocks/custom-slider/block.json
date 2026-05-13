@@ -1,0 +1,26 @@
+{
+  "name": "acf/custom-slider",
+  "title": "Custom Slider",
+  "description": "Custom Slider block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "custom-slider"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/custom-slider/custom-slider.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/custom-slider/preview.jpg"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+    "name": "acf/services-choices",
+    "title": "Services Choices",
+    "description": "Theme styled flexible choices  block.",
+    "category": "custom-layout",
+    "icon": "text",
+    "keywords": ["services-choices", "text", "rich text"],
+    "acf": {
+        "mode": "auto",
+        "renderTemplate": "services-choices.php"
+    },
+    "align": "full",
+    "supports" : {
+        "anchor" : true
+    },
+    "example": {
+        "attributes": {
+            "mode" : "preview",
+            "data" : {
+                "preview_image" : "services-choices/preview.jpg"
+            }
+        }
+    }
+}

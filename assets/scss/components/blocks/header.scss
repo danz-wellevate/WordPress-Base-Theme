@@ -1,0 +1,105 @@
+.block--custom-layout__header {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    // padding-top: 89px;
+    @media (max-width: $vp_mobileLandscape) {
+        // padding-top: 60px;
+        padding-bottom: 0px;
+    }
+
+
+    .container {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        .inner-container {
+            padding: 100px 0;  
+        }
+
+        h1 {
+            @include typography(60px, normal, 700, $black);
+            @media (max-width: $vp_mobileLandscape) {
+                @include typography(26px, normal, 700, $black);
+            }
+        }
+
+        .subheading {
+            @include typography(60px, normal, 700, #C7C7C7);
+            @media (max-width: $vp_mobileLandscape) {
+                @include typography(26px, normal, 700, #C7C7C7);
+            }
+        }
+
+        .text-highlight {
+            font-family: 'Aptos', sans-serif;
+            @include typography(30px, normal, 400, #434343);
+            display: flex;
+            align-items: center;
+            width: 100%;
+            margin-top: 100px;
+            display: inline-block;
+
+            @media (max-width: $vp_mobileLandscape) {
+                @include typography(16px, normal, 400, #434343);
+                margin-top: 60px;
+            }
+
+            .cursor {
+                display: inline-block;
+                width: 2px;
+                height: 1em;
+                background-color: #434343;
+                margin-left: 0;
+                margin-bottom: -3px;
+                animation: blink 0.7s infinite;
+            }
+
+            /* ✨ Blink animation */
+            @keyframes blink {
+                0%, 100% { opacity: 1; }
+                50% { opacity: 0; }
+            }
+
+            // #rotator {
+            //     position: relative;
+            //     display: inline-flex; /* Ensures proper alignment */
+            //     height: 1.2em;
+            //     // overflow: hidden;
+            //     vertical-align: text-bottom;
+            //     width: max-content; /* Prevents shrinking effects */
+            //     line-height: 50px;
+
+            //     @media (max-width: $vp_mobileLandscape) {
+            //         line-height: 23px;
+
+            //     }
+            // }
+            
+            // #rotator > span {
+            //     position: absolute;
+            //     top: 0;
+            //     left: 0;
+            //     white-space: nowrap; /* Prevents wrapping issues */
+            //     opacity: 0;
+            //     transform: translateY(100%);
+            //     will-change: transform, opacity;
+            //     margin-left: 7px;
+            // }
+        }
+        
+
+              
+
+        .cta-wrapper {
+            text-align: left;
+            .cta-link-title {
+                background-color: #F2F2F2;
+                color: $black;
+            }            
+        }
+    }
+}
+

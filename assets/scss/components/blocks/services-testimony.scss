@@ -1,0 +1,91 @@
+.block--custom-layout__services_testimony {
+      
+    padding: 100px 0;
+    margin: $gp_vertical_desktop 0;
+    margin-bottom: 150px;
+    @media (max-width: $vp_mobileLandscape) {
+        padding: 60px 0;
+        margin: $gp_vertical_mobile 0;
+        margin-bottom: 60px;
+    }
+
+    .inner-container {
+
+        .headlines {
+                    display: flex;
+        flex-direction: column;
+        align-items: center;
+            .heading {
+                color: $white;
+                text-align: center;
+                @include heading-style;
+                padding-bottom: 20px !important;
+                @media (max-width: $vp_mobileLandscape) {
+                    margin-bottom: 0px !important;
+                    padding-bottom: 30px !important;
+                    max-width: 300px; 
+                    word-wrap: break-word;
+                    white-space: normal; 
+                }
+            }
+        }
+
+
+        .testimonial-swiper {
+            color: $white;
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            gap: 0;
+         
+            @media (max-width: $vp_mobileLandscape) {
+                margin-bottom: 0px !important;
+                padding-bottom: 30px !important;
+            }
+            .content-item {
+                border: none;
+                padding-bottom: 30px;
+                @media (max-width: $vp_mobileLandscape) {
+                    padding-bottom: 5px !important;
+                }
+               .content .name .position{
+                    font-size: 20px;
+                    font-style: normal;
+                    font-weight: 400;
+                    line-height: 30px; 
+                    @media (max-width: $vp_mobileLandscape) {
+                        font-size: 14px;
+                        font-style: normal;
+                        font-weight: 600;
+                        line-height: normal;
+                    }
+               }
+               .content {
+                    padding-bottom: 50px;
+                    word-wrap: break-word;
+                    white-space: normal; 
+                    @media (max-width: $vp_mobileLandscape) {
+                        padding-bottom: 30px !important;
+                    }
+               }
+
+               .name .position {
+                    margin: 0;
+                    padding: 0;
+               }
+            }
+        }
+    }
+}
+
+/* Inactive dots */
+.swiper-pagination-bullet {
+    background-color: #D9D9D9;
+    opacity: 1; 
+}
+
+/* Active dot */
+.swiper-pagination-bullet-active {
+    background-color: #0037FF;
+}
+

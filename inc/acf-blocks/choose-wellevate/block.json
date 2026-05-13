@@ -1,0 +1,24 @@
+{
+    "name": "acf/choose-wellevate",
+    "title": "Choose Wellevate",
+    "description": "Theme styled Choose Wellevate block.",
+    "category": "custom-layout",
+    "icon": "text",
+    "keywords": ["choose-wellevate", "text", "rich text"],
+    "acf": {
+        "mode": "auto",
+        "renderTemplate": "choose-wellevate.php"
+    },
+    "align": "full",
+    "supports" : {
+        "anchor" : true
+    },
+    "example": {
+        "attributes": {
+            "mode" : "preview",
+            "data" : {
+                "preview_image" : "choose-wellevate/preview.jpg"
+            }
+        }
+    }
+}

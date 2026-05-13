@@ -1,0 +1,81 @@
+/* Talk To Markus Block Styles */
+.block--custom-layout__talk-to-markus {
+  .talk-to-markus {
+    background-color: #E6E6E6;
+    padding: 100px 0;
+
+    @media (max-width: $vp_mobileLandscape) {
+      padding: 40px 0;
+    }
+    .inner-content {
+      display: flex;
+      align-items: center;
+      gap: 100px;
+
+      @media (max-width: $vp_mobileLandscape) {
+        flex-direction: column;
+        gap: 40px;
+      }
+
+      .col {
+
+        .headlines {
+          .hero_title_text {
+            margin-bottom: 60px;
+            @media (max-width: $vp_mobileLandscape) {
+              margin-bottom: 20px;
+            }
+          }
+          .title_text {
+            font-family: 'Aptos', serif;
+            margin-bottom: 60px;
+            font-weight: 400;
+            @media (max-width: $vp_mobileLandscape) {
+              margin-bottom: 20px;
+            }
+          }
+          .cta-btn-desktop {
+            background-color: #FFF;
+          }
+        }
+
+        .image-card {
+          background-size: cover;
+          background-position: center;
+          border-radius: 10px;
+          padding: 20px;
+          position: relative;
+          height: 420px;
+          @media (max-width: $vp_mobileLandscape) {
+            height: 320px;
+          }
+
+            .name {
+              bottom: 20px;
+              left: 20px;
+              top: auto;
+              position: absolute;
+            }
+        }
+
+        &:nth-child(1) {
+          flex: 1.5;
+        }
+        
+      }
+    }
+  }
+
+  .outro-headlines {
+    padding: 100px 0;
+    @media (max-width: $vp_mobileLandscape) {
+      padding: 80px 0;
+    }
+    .hero_title_text {
+      margin-bottom: 60px;
+      @media (max-width: $vp_mobileLandscape) {
+        margin-bottom: 20px;
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+/* Our Services Design Block Styles */
+.block--custom-layout__our-services-design {
+  @include section-padding($gp_vertical_desktop, $gp_vertical_mobile, $gp_vertical_tablet);
+
+  .osd-content-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:60px;
+    margin-top: 60px;
+    .osd-content-block {
+      .osd-header-block {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+      .osd-item-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 30px;
+        .osd-item {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          padding: 10px;
+          background-color: $gray-1;
+          border-radius: 5px;
+        }
+      }
+    }
+
+    @media (max-width: $vp_tabletLandscape) {
+      margin-top: 40px;
+      gap: 40px;
+
+      .osd-item-list {
+        margin-top: 20px !important;
+        .osd-item {
+          padding: 5px;
+        }
+      }
+
+      svg {
+        width: auto;
+        height: 30px;
+      }
+    }
+
+    @media (max-width: $vp_mobileLandscape) {
+      grid-template-columns: repeat(1, 1fr);
+      margin-top: 40px;
+      gap: 40px;
+      .osd-header-block {
+        gap: 10px !important;
+      }
+      .osd-item-list {
+        margin-top: 10px !important;
+        .osd-item {
+          padding: 2px 10px !important;
+        }
+      }
+      svg {
+        width: auto;
+        height: 25px;
+      }
+    }
+  }
+}

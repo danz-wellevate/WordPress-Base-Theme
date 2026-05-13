@@ -1,0 +1,73 @@
+.block--custom-layout__collaboration-logos {
+    padding: 100px 0;
+    background-color: $white;
+    margin: $gp_vertical_desktop 0;
+    @media (max-width: $vp_mobileLandscape) {
+        padding: 60px 0;
+        margin: $gp_vertical_mobile 0;
+    }
+    .headlines {
+        margin-bottom: 70px;
+        .heading {
+            font-size: 26px;
+            color: $black;
+            font-weight: 700;
+            text-align: center;
+            line-height: 36px;
+            @media (max-width: $vp_mobileLandscape) {
+               font-size: 18px;
+            }
+        }
+    }
+
+    .content-repeater {
+        position: relative;
+
+        .right-overlay {
+            position: absolute;
+            height: 100%;
+            width: 20%;
+            background: #ffffff;
+            background: linear-gradient(270deg, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0.4) 35%, rgba(255, 255, 255, 0.29) 65%, rgba(255, 255, 255, 0) 100%);
+            z-index: 9;
+            right: 0;
+        }
+
+        .left-overlay {
+            position: absolute;
+            height: 100%;
+            width: 20%;
+            background: #ffffff;
+            background: linear-gradient(90deg, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0.4) 35%, rgba(255, 255, 255, 0.29) 65%, rgba(255, 255, 255, 0) 100%);
+            z-index: 9;
+        }
+
+        .top-level-slider {
+            margin-bottom: 63px;
+        }
+
+        .corporate-logos {
+            position: relative;
+            &::after {
+                content: '';
+                position: absolute;
+                inset: 0;
+                z-index: 10;
+                cursor: default;
+            }
+        }
+
+        .swiper-wrapper {
+            transition-timing-function: linear !important;
+            .swiper-slide {
+                img {
+                    height: 60px;
+
+                    @media (max-width: $vp_mobileLandscape) {
+                        max-height: 25px;
+                    }
+                }
+            }
+        }
+    }
+}

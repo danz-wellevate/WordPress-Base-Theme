@@ -1,0 +1,160 @@
+.block--custom-layout__approach-table {
+  @include section-padding($gp_vertical_desktop, $gp_vertical_mobile);
+    .container {
+        @media (max-width: $vp_tabletLandscape) {
+            padding-left: $gp_horizontal_mobile;
+            padding-right: $gp_horizontal_mobile;
+        }
+    }
+
+    .inner-container {
+        .headlines {
+
+            .heading {
+                @include heading-style;
+                
+            }
+    
+            .descriptor {
+                @include descriptor-style;
+            }
+        }
+    }
+
+    .table-business-approach {
+        margin-top: 70px;
+        @media (max-width: $vp_tabletLandscape) {
+            margin-top: 30px;
+        }
+        thead {
+            
+            tr {
+                th {
+                    vertical-align: middle;
+                    justify-content: center;
+                    align-items: center;
+                    font-size: 20px;
+                    text-align: center;
+                    border-top: 0;
+                    border-bottom: 0;
+                    padding: 1.5rem.75rem;
+
+                 
+                    @media (max-width: $vp_mobileLandscape) {
+                        font-size: 12px;
+                        span {display: none;}
+                        min-width: 100px;
+                        padding: 0.5rem;
+                    }
+                  
+                }
+
+                th:nth-child(2) {
+                    background-color: #f0f0f0; // Change to your desired color
+                }
+            }
+
+        }
+        
+        tbody {
+            tr {
+                th {
+                    font-size: 20px;
+                    vertical-align: middle;
+                    display: flex;
+                    align-items: center;
+                    @media (max-width: $vp_mobileLandscape) {
+                        font-size: 12px;
+                        display: flex;
+                    }
+
+                    svg {
+                        height: 30px;
+                        width: 30px;
+                        margin-right: 30px;
+
+                        @media (max-width: $vp_mobileLandscape) {
+                            height: 20px;
+                            width: 20px;
+                            margin-right: 15px;
+                        }
+                    }
+                }
+
+
+
+                td {
+                    padding: 1.5rem.75rem;
+                    text-align: center;
+                }
+
+                // Apply background color to the second column
+                td:nth-child(2) {
+                    background-color: #f0f0f0; // Change to your desired color
+                }
+            }
+
+
+            
+            
+        }
+        .business_image {
+            align-self: center;
+            height: 18px;
+            width: auto;
+            margin: 0 auto;
+            object-fit: contain; 
+            @media (max-width: 768px) {
+                height: 12px !important;
+                width: auto;
+             
+            }
+        }
+    }
+}
+
+
+@media (min-width: $vp_tabletPortrait) {
+    .mobile-dropdown {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .table-business-approach thead tr th:nth-child(4),
+    .table-business-approach thead tr th:nth-child(5),
+    .table-business-approach thead tr th:nth-child(6) {
+        display: none;
+    }
+
+    /* Hide all columns except Wellevate and the active one */
+    .table-business-approach td {
+        display: none;
+    }
+
+    /* Always show Wellevate */
+    .table-business-approach .wellevate-column {
+        display: table-cell;
+    }
+
+    /* Make sure one column is visible on load */
+    .table-business-approach .freelancer-column {
+        display: table-cell;
+    }
+
+    /* Style the dropdown */
+    .mobile-dropdown {
+        text-align: center;
+        font-size: 12px;
+        font-weight: 700;
+        width: 100%;
+        border: 0;
+    }
+}
+
+.hide-on-mobile {
+    @media (max-width: 768px) {
+        display: none !important;
+    }
+}

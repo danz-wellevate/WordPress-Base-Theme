@@ -1,0 +1,26 @@
+{
+  "name": "acf/iframe",
+  "title": "Iframe",
+  "description": "Iframe block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "iframe"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/iframe/iframe.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/iframe/preview.jpg"
+      }
+    }
+  }
+}

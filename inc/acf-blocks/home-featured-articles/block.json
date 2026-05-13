@@ -1,0 +1,26 @@
+{
+  "name": "acf/home-featured-articles",
+  "title": "Home Featured Articles",
+  "description": "Home Featured Articles block.",
+  "category": "custom-layout",
+  "icon": "layout",
+  "keywords": [
+    "home-featured-articles"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "inc/acf-blocks/home-featured-articles/home-featured-articles.php"
+  },
+  "align": "full",
+  "supports": {
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "preview_image": "inc/acf-blocks/home-featured-articles/preview.jpg"
+      }
+    }
+  }
+}
